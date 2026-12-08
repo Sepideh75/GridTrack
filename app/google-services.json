@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "31527787650",
+    "project_id": "gridtrack-d9c96",
+    "storage_bucket": "gridtrack-d9c96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31527787650:android:47224439d0b7d61bac689b",
+        "android_client_info": {
+          "package_name": "com.example.gridtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkSWPP38FN2IwrcXtiRZHjHaKFo7t7K1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

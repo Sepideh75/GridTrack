@@ -1,0 +1,92 @@
+
+<resources>
+    <string name="app_name">GridTrack</string>
+
+    <string name="home">Inicio</string>
+    <string name="standings">Clasificación</string>
+    <string name="calendar">Calendario</string>
+    <string name="my_driver">Mi Piloto</string>
+
+    <string name="season_overview">Resumen de la Temporada</string>
+    <string name="championship_standings">Clasificación del Campeonato</string>
+    <string name="race_calendar">Calendario de Carreras</string>
+
+    <string name="driver_leader">LÍDER DEL CAMPEONATO DE PILOTOS</string>
+    <string name="constructor_leader">LÍDER DEL CAMPEONATO DE CONSTRUCTORES</string>
+    <string name="next_gp">PRÓXIMO GRAN PREMIO</string>
+    <string name="refresh">Actualizar Datos</string>
+
+    <string name="drivers">Pilotos</string>
+    <string name="constructors">Constructores</string>
+    <string name="points_wins">%1$s Puntos • %2$s Victorias</string>
+
+    <string name="login">Iniciar Sesión</string>
+    <string name="signup">Registrarse</string>
+    <string name="email">Correo Electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+    <string name="remember">Recordar Credenciales</string>
+    <string name="create_account">Crear Cuenta</string>
+    <string name="back_login">Volver al Inicio de Sesión</string>
+
+    <string name="favorite_driver">MI PILOTO FAVORITO</string>
+    <string name="choose_driver">Elige tu piloto favorito:</string>
+    <string name="save_favorite">Guardar Favorito</string>
+    <string name="favorite_saved">¡Favorito guardado!</string>
+    <string name="suggest_driver">Sugerir Piloto Aleatorio</string>
+    <string name="shake_instruction">¡Agita el teléfono para sugerir un piloto!</string>
+
+    <string name="retry">Reintentar</string>
+    <string name="loading">Cargando...</string>
+
+    <string name="world_championship">CAMPEONATO MUNDIAL DE FÓRMULA 1 2026</string>
+    <string name="error_load_season">No se pudo cargar la temporada. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="unknown_team">Equipo desconocido</string>
+    <string name="driver_championship">CAMPEONATO DE PILOTOS</string>
+    <string name="constructor_championship">CAMPEONATO DE CONSTRUCTORES</string>
+    <string name="no_driver_standings">No hay clasificación de pilotos disponible.</string>
+    <string name="no_constructor_standings">No hay clasificación de constructores disponible.</string>
+
+    <string name="calendar_2026">CALENDARIO DE CARRERAS 2026</string>
+    <string name="no_upcoming_season">No quedan carreras en la temporada 2026.</string>
+    <string name="error_load_standings">No se pudo cargar la clasificación. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="pts">%1$s PTS</string>
+    <string name="wins">%1$s victorias</string>
+
+    <string name="no_races">No hay carreras disponibles.</string>
+    <string name="error_load_calendar">No se pudo cargar el calendario. Inténtalo de nuevo.</string>
+    <string name="formula_one_season">TEMPORADA 2026 DE FÓRMULA 1</string>
+    <string name="upcoming_gp">PRÓXIMO GRAN PREMIO</string>
+    <string name="season_complete">TEMPORADA FINALIZADA</string>
+    <string name="no_upcoming_calendar">No hay próximas carreras en el calendario de 2026.</string>
+    <string name="gp_events">%1$d GRANDES PREMIOS</string>
+
+    <string name="please_login">Primero inicia sesión.</string>
+    <string name="error_load_drivers">No se pudieron cargar los pilotos.</string>
+    <string name="error_load_favorite">No se pudo cargar el piloto favorito.</string>
+    <string name="error_save_favorite">No se pudo guardar el favorito.</string>
+    <string name="no_favorite">Ningún favorito seleccionado</string>
+    <string name="saving">Guardando...</string>
+    <string name="suggested_driver">Sugerido: %1$s</string>
+    <string name="no_accelerometer">Acelerómetro no disponible</string>
+
+    <string name="round">RONDA %1$s</string>
+    <string name="next_race">PRÓXIMA CARRERA</string>
+    <string name="completed">FINALIZADA</string>
+    <string name="upcoming">PRÓXIMA</string>
+    <string name="location_label">UBICACIÓN</string>
+    <string name="race_date">FECHA DE CARRERA</string>
+
+
+    <string name="auth_login_title">GridTrack - Iniciar Sesión</string>
+    <string name="auth_signup_title">GridTrack - Registrarse</string>
+    <string name="auth_no_account">¿No tienes una cuenta? Regístrate</string>
+    <string name="auth_enter_both">Introduce tu correo y contraseña</string>
+    <string name="auth_login_failed">No se pudo iniciar sesión. Inténtalo de nuevo.</string>
+    <string name="auth_fill_fields">Completa todos los campos</string>
+    <string name="auth_passwords_mismatch">Las contraseñas no coinciden</string>
+    <string name="auth_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="auth_signup_failed">Error al registrarse:</string>
+    <string name="auth_try_again">Inténtalo de nuevo</string>
+
+</resources>

@@ -1,0 +1,92 @@
+
+<resources>
+    <string name="app_name">GridTrack</string>
+
+    <string name="home">Home</string>
+    <string name="standings">Standings</string>
+    <string name="calendar">Calendar</string>
+    <string name="my_driver">My Driver</string>
+
+    <string name="season_overview">Season Overview</string>
+    <string name="championship_standings">Championship Standings</string>
+    <string name="race_calendar">Race Calendar</string>
+
+    <string name="driver_leader">DRIVER CHAMPIONSHIP LEADER</string>
+    <string name="constructor_leader">CONSTRUCTOR CHAMPIONSHIP LEADER</string>
+    <string name="next_gp">NEXT GRAND PRIX</string>
+    <string name="refresh">Refresh Season Data</string>
+
+    <string name="drivers">Drivers</string>
+    <string name="constructors">Constructors</string>
+    <string name="points_wins">%1$s Points • %2$s Wins</string>
+
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="remember">Remember Credentials</string>
+    <string name="create_account">Create Account</string>
+    <string name="back_login">Back to Login</string>
+
+    <string name="favorite_driver">MY FAVORITE DRIVER</string>
+    <string name="choose_driver">Choose your favorite driver:</string>
+    <string name="save_favorite">Save Favorite</string>
+    <string name="favorite_saved">Favorite saved!</string>
+    <string name="suggest_driver">Suggest Random Driver</string>
+    <string name="shake_instruction">Shake your phone to suggest a driver!</string>
+
+    <string name="retry">Retry</string>
+    <string name="loading">Loading...</string>
+
+    <string name="world_championship">2026 FORMULA 1 WORLD CHAMPIONSHIP</string>
+    <string name="error_load_season">Unable to load season information. Check your connection and try again.</string>
+    <string name="unknown_team">Unknown Team</string>
+    <string name="driver_championship">DRIVER CHAMPIONSHIP</string>
+    <string name="constructor_championship">CONSTRUCTOR CHAMPIONSHIP</string>
+    <string name="no_driver_standings">No driver standings available.</string>
+    <string name="no_constructor_standings">No constructor standings available.</string>
+
+    <string name="calendar_2026">2026 RACE CALENDAR</string>
+    <string name="no_upcoming_season">No upcoming races remaining in the 2026 season.</string>
+    <string name="error_load_standings">Unable to load standings. Check your connection and try again.</string>
+    <string name="pts">%1$s PTS</string>
+    <string name="wins">%1$s wins</string>
+
+    <string name="no_races">No races available.</string>
+    <string name="error_load_calendar">Unable to load the race calendar. Please try again.</string>
+    <string name="formula_one_season">2026 FORMULA 1 SEASON</string>
+    <string name="upcoming_gp">UPCOMING GRAND PRIX</string>
+    <string name="season_complete">SEASON COMPLETE</string>
+    <string name="no_upcoming_calendar">No upcoming races in the 2026 calendar.</string>
+    <string name="gp_events">%1$d GRAND PRIX EVENTS</string>
+
+    <string name="please_login">Please log in first.</string>
+    <string name="error_load_drivers">Could not load drivers.</string>
+    <string name="error_load_favorite">Could not load saved favorite.</string>
+    <string name="error_save_favorite">Could not save favorite.</string>
+    <string name="no_favorite">No favorite selected</string>
+    <string name="saving">Saving...</string>
+    <string name="suggested_driver">Suggested: %1$s</string>
+    <string name="no_accelerometer">Accelerometer not available</string>
+
+    <string name="round">ROUND %1$s</string>
+    <string name="next_race">NEXT RACE</string>
+    <string name="completed">COMPLETED</string>
+    <string name="upcoming">UPCOMING</string>
+    <string name="location_label">LOCATION</string>
+    <string name="race_date">RACE DATE</string>
+
+
+    <string name="auth_login_title">GridTrack - Login</string>
+    <string name="auth_signup_title">GridTrack - Sign Up</string>
+    <string name="auth_no_account">Don\'t have an account? Sign Up</string>
+    <string name="auth_enter_both">Enter your email and password</string>
+    <string name="auth_login_failed">Login failed. Please try again.</string>
+    <string name="auth_fill_fields">Fill in all fields</string>
+    <string name="auth_passwords_mismatch">Passwords do not match</string>
+    <string name="auth_short_password">Password must have at least 6 characters</string>
+    <string name="auth_signup_failed">Sign up failed:</string>
+    <string name="auth_try_again">Please try again</string>
+
+</resources>
